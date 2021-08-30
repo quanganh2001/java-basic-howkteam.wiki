@@ -24,3 +24,19 @@ Ngôn ngữ lập trình **Java** có những đặc trưng cơ bản sau:
 - **Java bỏ đa kế thừa** trong C++ thay bằng sử dụng Interface
 
 ![java features](https://f.howkteam.vn/Upload/cke/images/2_IMAGE%20TUTORIAL/4_Java/1_Java%20c%C6%A1%20b%E1%BA%A3n%20%C4%91%E1%BA%BFn%20OOP/B01_Ls%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java/2_Li%CC%A3ch%20s%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java_Howkteam_com.gif)
+# Những đặc điểm nổi bật có trong Java
+**Độc lập phần cứng và hệ điều hành:** Java được thiết kế để biên dịch code thành **bytecode** và **bytecode** sẽ chạy trên môi trường thực thi. Nên chương trình Java có thể chạy trên nhiều thiết bị, nhiều hệ điều hành khác nhau.
+
+![compile](https://f.howkteam.vn/Upload/cke/images/2_IMAGE%20TUTORIAL/4_Java/1_Java%20c%C6%A1%20b%E1%BA%A3n%20%C4%91%E1%BA%BFn%20OOP/B01_Ls%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java/3_Li%CC%A3ch%20s%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java_Howkteam_com.png) <br>
+**Mạnh mẽ**: quá trình cấp phát, giải phóng bộ nhớ thực hiện tự động. Không sử dụng con trỏ hoặc phép toán con trỏ.
+
+**Bảo mật**: Do Java phải biên dịch qua máy ảo Java (JVM) nên sẽ được bảo mật cao hơn khi mọi đối tượng phải qua JVM mới đến hệ điều hành.
+
+![java class](https://f.howkteam.vn/Upload/cke/images/2_IMAGE%20TUTORIAL/4_Java/1_Java%20c%C6%A1%20b%E1%BA%A3n%20%C4%91%E1%BA%BFn%20OOP/B01_Ls%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java/4_Li%CC%A3ch%20s%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java_Howkteam_com.png)
+# Kết luận
+Nội dung bài này giúp các bạn nắm được:
+
+- Sơ lược về ngôn ngữ Java
+- Những đặc trưng của ngôn ngữ Java
+
+Bài sau chúng ta sẽ bắt đầu tìm hiểu về ngôn ngữ Java với bài học CÀI ĐẶT MÔI TRƯỜNG JAVA.
