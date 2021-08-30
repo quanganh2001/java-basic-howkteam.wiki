@@ -9,6 +9,7 @@ Trong bài học này, chúng ta sẽ cùng tìm hiểu các vấn đề:
 **Java** là ngôn ngữ lập trình thuần hướng đối tượng được phát triển bởi Sun Microsystems (Sau này được **Oracle** mua lại).
 
 **Java** được khởi đầu bởi **James Gosling** và đồng nghiệp, ban đầu được gọi là Oak (nghĩa là cây sồi do ngoài cơ quan ông **Gosling** trồng nhiều cây này).
+
 ![History Java](https://f.howkteam.vn/Upload/cke/images/2_IMAGE%20TUTORIAL/4_Java/1_Java%20c%C6%A1%20b%E1%BA%A3n%20%C4%91%E1%BA%BFn%20OOP/B01_Ls%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java/1_Li%CC%A3ch%20s%C6%B0%CC%89%20pha%CC%81t%20tri%C3%AA%CC%89n%20va%CC%80%20ti%CC%81nh%20n%C4%83ng%20cu%CC%89a%20Java_Howkteam_com.png)
 
 Dự định ban đầu của **Java** là thay cho **C++** với những tính năng giống **Objective-C** (ngôn ngữ phát triển của Apple).
